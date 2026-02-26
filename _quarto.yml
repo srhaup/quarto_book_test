@@ -1,0 +1,26 @@
+project:
+  type: book
+  resources:
+    - highlight.js
+    - hl.css
+
+book:
+  title: "quarto_book_test"
+  author: "Norah Jones"
+  date: "2/26/2026"
+  sidebar: 
+    collapse-level: 1
+  chapters:
+    - index.qmd
+    - test.qmd
+    - test2.qmd
+
+
+format:
+  html:
+    theme: cosmo
+    include-in-header:
+      file: header.html
+    css: hl.css
+
+

@@ -1,0 +1,15 @@
+{
+  "hash": "705a1aab1de72499bb5657e6dc303833",
+  "result": {
+    "engine": "knitr",
+    "markdown": "# Test\n\n::: {.panel-tabset}\n\n### R\n\n\n::: {.cell}\n\n```{.r .cell-code}\ntest = function(x, y){\n  return(paste0(\"Here is your result: \", sum(x,y)))\n}\n```\n:::\n\n\n### SAS\n\n```sas\nproc freq data=test;\n  where flag=\"Y\";\n  tables var1*var2 /list missing out=outtbl;\nrun;\n```\n\n:::\n",
+    "supporting": [],
+    "filters": [
+      "rmarkdown/pagebreak.lua"
+    ],
+    "includes": {},
+    "engineDependencies": {},
+    "preserve": {},
+    "postProcess": true
+  }
+}

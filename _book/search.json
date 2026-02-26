@@ -1,0 +1,32 @@
+[
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "quarto_book_test",
+    "section": "",
+    "text": "Preface\nThis is a Quarto book.\nTo learn more about Quarto books visit https://quarto.org/docs/books.\n\n1 + 1\n\n[1] 2",
+    "crumbs": [
+      "Preface"
+    ]
+  },
+  {
+    "objectID": "test.html",
+    "href": "test.html",
+    "title": "1  Test",
+    "section": "",
+    "text": "RSAS\n\n\n\ntest = function(x, y){\n  return(paste0(\"Here is your result: \", sum(x,y)))\n}\n\n\n\nproc freq data=test;\n  where flag=\"Y\";\n  tables var1*var2 /list missing out=outtbl;\nrun;",
+    "crumbs": [
+      "<span class='chapter-number'>1</span>  <span class='chapter-title'>Test</span>"
+    ]
+  },
+  {
+    "objectID": "test2.html",
+    "href": "test2.html",
+    "title": "2  Test 2",
+    "section": "",
+    "text": "proc freq data=test;\n  where flag=\"Y\";\n  tables var1*var2 /list missing out=outtbl;\nrun;",
+    "crumbs": [
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>Test 2</span>"
+    ]
+  }
+]

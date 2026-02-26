@@ -1,0 +1,18 @@
+<script src="highlight.js"></script>
+<script>
+window.addEventListener("DOMContentLoaded", function () {
+  if (typeof hljs === "undefined") return;
+  document
+    .querySelectorAll(
+      "pre.sas > code, pre.SAS > code, pre code.language-sas, code.language-sas"
+    )
+    .forEach(function (block) {
+      if (!/\b(language-)?sas\b/i.test(block.className)) {
+        block.classList.add("language-sas");
+      }
+      if (!block.classList.contains("hljs")) {
+        hljs.highlightElement(block);
+      }
+    });
+});
+</script>

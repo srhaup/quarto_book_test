@@ -1,0 +1,8 @@
+# Test 2
+
+```sas
+proc freq data=test;
+  where flag="Y";
+  tables var1*var2 /list missing out=outtbl;
+run;
+```

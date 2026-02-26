@@ -1,0 +1,22 @@
+# Test
+
+::: {.panel-tabset}
+
+### R
+
+```{r}
+test = function(x, y){
+  return(paste0("Here is your result: ", sum(x,y)))
+}
+```
+
+### SAS
+
+```sas
+proc freq data=test;
+  where flag="Y";
+  tables var1*var2 /list missing out=outtbl;
+run;
+```
+
+:::
